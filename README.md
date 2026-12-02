@@ -14,12 +14,6 @@
 
 ### stuff
 
-[`luma-translate`](https://github.com/blush1337/luma-translate)  
-desktop translator
-
-[`burmaldacord`](https://github.com/blush1337/burmaldacord)  
-vencord fork with custom plugins
-
 [`discord-banner-cutter`](https://github.com/blush1337/discord-banner-cutter)  
 discord banner utility
 
