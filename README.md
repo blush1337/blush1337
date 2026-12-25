@@ -1,22 +1,9 @@
-<div align="center">
-
-# blushy
-
-`Python` · `TypeScript` · `C++`
-
-</div>
-
----
-
-### public projects
-
-| project | description |
-| :-- | :-- |
-| [discord-banner-cutter](https://github.com/blush1337/discord-banner-cutter) | Discord banner utility |
-| [burmaldasounder](https://github.com/blush1337/burmaldasounder) | Audio-related project |
-| [xmr](https://github.com/blush1337/xmr) | Python project |
-
----
+<p align="center">
+  <strong><samp>blushy</samp></strong><br>
+  <a href="https://www.python.org/"><img alt="Python" src="assets/python.svg" width="28" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="assets/typescript.svg" width="28" height="28" /></a>&nbsp;&nbsp;
+  <a href="https://isocpp.org/"><img alt="C++" src="assets/cplusplus.svg" width="28" height="28" /></a>
+</p>
 
 <p align="center">
   <picture>
@@ -34,3 +21,5 @@
     />
   </picture>
 </p>
+
+<p align="center"><sub><a href="https://github.com/blush1337/discord-banner-cutter">banner cutter</a> / <a href="https://github.com/blush1337/burmaldasounder">burmaldasounder</a> / <a href="https://github.com/blush1337/xmr">xmr</a></sub></p>
