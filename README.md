@@ -2,32 +2,21 @@
 
 # blushy
 
-<br>
-
-[![Python](https://img.shields.io/badge/python-111111?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![TypeScript](https://img.shields.io/badge/typescript-111111?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![C++](https://img.shields.io/badge/c++-111111?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+`Python` · `TypeScript` · `C++`
 
 </div>
 
-<br>
+---
 
-### stuff
+### public projects
 
-[`discord-banner-cutter`](https://github.com/blush1337/discord-banner-cutter)  
-discord banner utility
+| project | description |
+| :-- | :-- |
+| [discord-banner-cutter](https://github.com/blush1337/discord-banner-cutter) | Discord banner utility |
+| [burmaldasounder](https://github.com/blush1337/burmaldasounder) | Audio-related project |
+| [xmr](https://github.com/blush1337/xmr) | Python project |
 
-[`burmaldasounder`](https://github.com/blush1337/burmaldasounder)  
-audio-related stuff
-
-[`xmr`](https://github.com/blush1337/xmr)  
-random python project
-
-<br>
-
-<div align="center">
-
-</div>
+---
 
 <p align="center">
   <picture>
